@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Services | CodeClarityTech - Web, Mobile, AI & DevOps Solutions | Expert Development Services</title>
+<meta name="description" content="Explore CodeClarityTech's expert services in web & mobile development, AI, backend APIs, UI/UX design, DevOps, data analytics, Shopify, WordPress development and more. Custom software solutions for businesses worldwide." />
+<meta name="keywords" content="web development services, mobile app development, AI solutions, DevOps services, backend API development, UI UX design, Shopify development, WordPress development, custom software" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="CodeClarityTech" />
+<link rel="canonical" href="https://yourdomain.com/services.html" />
+<meta property="og:title" content="CodeClarityTech Services - Web, Mobile, AI & DevOps Solutions" />
+<meta property="og:description" content="Expert development services including web apps, mobile apps, AI solutions, DevOps, and custom software development." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://yourdomain.com/services.html" />
+<meta property="og:image" content="https://yourdomain.com/services-og-image.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      background: linear-gradient(110deg, #111625 0%, #23263a 100%);
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+    }
+    .service-hero {
+      text-align: center;
+      padding: 60px 0 28px 0;
+      background: #141c32;
+      box-shadow: 0 2px 20px rgba(20,28,50,0.10);
+    }
+    .service-hero h1 {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 10px;
+    }
+    .service-hero p {
+      font-size: 1.12rem;
+      color: #c7cceb;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .services-section {
+      max-width: 980px;
+      margin: 40px auto 0 auto;
+      padding: 0 20px;
+    }
+    .services-title {
+      font-size: 2rem;
+      color: #ff6600;
+      margin-bottom: 7px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .services-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      justify-items: center;
+      margin-bottom: 50px;
+    }
+    @media (max-width: 1000px) {
+      .services-cards { grid-template-columns: repeat(2, 1fr);}
+    }
+    @media (max-width: 700px) {
+      .services-cards { grid-template-columns: 1fr;}
+    }
+    .service-card {
+      background: #181f2f;
+      border: 1.5px solid #23263a;
+      border-radius: 17px;
+      box-shadow: 0 3px 24px rgba(40, 80, 170, 0.08);
+      padding: 32px 18px 24px 18px;
+      width: 100%;
+      min-height: 240px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: relative;
+      transition: transform 0.18s, box-shadow 0.18s, border 0.2s;
+    }
+    .service-card:hover {
+      transform: translateY(-7px) scale(1.03);
+      box-shadow: 0 8px 38px rgba(90, 160, 255, 0.12);
+      border: 1.5px solid #47a0ff;
+    }
+    .service-icon {
+      font-size: 2.18rem;
+      width: 47px;
+      height: 47px;
+      border-radius: 100px;
+      background: #23263a;
+      color: #ff6600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 19px;
+      box-shadow: 0 2px 8px rgba(64, 90, 180, 0.07);
+    }
+    .service-card h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.13rem;
+      color: #47a0ff;
+      font-weight: 600;
+      letter-spacing: .2px;
+    }
+    .service-card p {
+      font-size: 0.99rem;
+      color: #c5cee9;
+      flex: 1 1 auto;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .service-btn {
+      color: #fff;
+      background: #ff6600;
+      border: none;
+      padding: 7px 18px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: auto;
+      transition: background 0.14s;
+      text-decoration: none;
+    }
+    .service-btn:hover {
+      background: #e65c00;
+    }
+    .approach-section, .why-us-section {
+      max-width: 900px;
+      margin: 58px auto 0 auto;
+      padding: 0 18px;
+    }
+    .approach-title, .why-us-title {
+      font-size: 1.34rem;
+      color: #47a0ff;
+      font-weight: 600;
+      margin-bottom: 14px;
+      letter-spacing: .5px;
+      text-align: center;
+    }
+    .approach-content, .why-us-content {
+      color: #c5cee9;
+      font-size: 1.03rem;
+      text-align: center;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Load Navbar dynamically -->
+  <header id="navbar"></header>
+
+  <div class="service-hero">
+    <h1>Our Services</h1>
+    <p>
+      CodeClarityTech delivers innovative, future-ready solutions—custom web & mobile applications, product design, DevOps, and artificial intelligence for startups and enterprises worldwide.
+    </p>
+  </div>
+
+  <section class="services-section">
+  <div class="services-title">What We Offer</div>
+  <div class="services-cards">
+    <div class="service-card">
+      <div class="service-icon">&#128187;</div>
+      <h3>Web Development</h3>
+      <p>Modern, fast, and scalable websites and web applications crafted with latest web development technologies such as React and Node.js.</p>
+      <a href="services/web-development.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128194;</div>
+      <h3>WordPress Development</h3>
+      <p>Robust and flexible WordPress websites and e-commerce solutions built for speed and ease of management.</p>
+      <a href="services/wordpress-development.html" class="service-btn">Learn More</a>
+      
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128722;</div>
+      <h3>Shopify Development</h3>
+      <p>Custom Shopify stores tailored for your brand with seamless shopping experience and scalable integrations.</p>
+      <a href="services/shopify-development.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128241;</div>
+      <h3>Mobile App Development</h3>
+      <p>Besmart cross-platform and native mobile solutions for iOS & Android using Flutter, React Native, and Swift.</p>
+      <a href="services/mobile-app-development.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128640;</div>
+      <h3>Backend &amp; API Engineering</h3>
+      <p>Robust, secure backends and APIs built with Node.js, Django, Express, GraphQL & MongoDB/PostgreSQL.</p>
+      <a href="services/backend-api-engineering.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128396;</div>
+      <h3>UI/UX Design</h3>
+      <p>Crafting exceptional interfaces and user experiences through Figma, Adobe XD, and web best practices.</p>
+      <a href="services/ui-ux-design.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#9881;&#65039;</div>
+      <h3>DevOps & Containerization</h3>
+      <p>CI/CD, cloud deployment, Kubernetes, and Docker orchestration for seamless development and delivery.</p>
+      <a href="services/devops-containerization.html" class="service-btn">Learn More</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128202;</div>
+      <h3>Data Analytics &amp; AI</h3>
+      <p>From BI dashboards to custom AI models—unlock the power of your data with Python, TensorFlow, and Power BI.</p>
+      <a href="services/data-analytics-ai.html" class="service-btn">Learn More</a>
+    </div>
+  </div>
+</section>
+
+  <section class="approach-section">
+    <div class="approach-title">Our Approach</div>
+    <div class="approach-content">
+      <p>
+        We believe every business is unique. That’s why we combine agile processes, deep client collaboration, and creative problem-solving. From ideation to deployment, you’ll get transparency, efficiency, and responsive support.
+      </p>
+    </div>
+  </section>
+
+  <section class="why-us-section">
+    <div class="why-us-title">Why Choose CodeClarityTech?</div>
+    <div class="why-us-content">
+      <p>
+        - Technical excellence and reliability<br>
+        - Modern designs and smooth user experience<br>
+        - Genuine partnership and honest feedback<br>
+        - Flexible engagement models and scalable solutions<br>
+        - Proven results for global clients
+      </p>
+      <p>
+        <strong>Ready to get started?</strong>
+        <a href="contactus.html" style="color:#47a0ff;text-decoration:underline;">Contact Us Today</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Load Footer dynamically -->
+  <footer id="footer"></footer>
+
+  <script>
+    function includeHTML(id, url) {
+      fetch(url)
+        .then(response => {
+          if (!response.ok) throw new Error(`Failed to load: ${url}`);
+          return response.text();
+        })
+        .then(content => {
+          document.getElementById(id).innerHTML = content;
+          if (id === 'navbar') {
+            // Initialize nav toggle JS if required
+            const navToggle = document.querySelector('.nav-toggle');
+            const navList = document.querySelector('.nav-list');
+
+            navToggle.addEventListener('click', () => {
+              navList.classList.toggle('nav-open');
+              navToggle.classList.toggle('open');
+            });
+
+            document.querySelectorAll('.nav-list a').forEach(link => {
+              link.addEventListener('click', () => {
+                if (navList.classList.contains('nav-open')) {
+                  navList.classList.remove('nav-open');
+                  navToggle.classList.remove('open');
+                }
+              });
+            });
+          }
+        })
+        .catch(console.error);
+    }
+    includeHTML('navbar', 'navbar.html');
+    includeHTML('footer', 'footer.html');
+  </script>
+</body>
+</html>

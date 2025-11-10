@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | CodeClarityTech - Innovative Web & AI Solutions Portfolio | Our Work</title>
+<meta name="description" content="Discover CodeClarityTech’s impactful projects including e-commerce platforms, real-time chat apps, and AI engines built using the latest technologies." />
+
+  <meta name="keywords" content="codeclaritytech projects, web development portfolio, mobile app projects, AI solutions, e-commerce development, chat app development" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="CodeClarityTech" />
+<link rel="canonical" href="https://yourdomain.com/project.html" />
+<meta property="og:title" content="CodeClarityTech Projects - Web, Mobile & AI Solutions Portfolio" />
+<meta property="og:description" content="Explore our innovative projects including e-commerce platforms, mobile apps, and AI solutions." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://yourdomain.com/project.html" />
+<meta property="og:image" content="https://yourdomain.com/projects-og-image.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      background: linear-gradient(110deg, #111625 0%, #23263a 100%);
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+    }
+    .projects-hero {
+      text-align: center;
+      padding: 60px 0 28px 0;
+      background: #141c32;
+      box-shadow: 0 2px 20px rgba(20,28,50,0.10);
+    }
+    .projects-hero h1 {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+    .projects-hero p {
+      font-size: 1.16rem;
+      color: #c7cceb;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    .projects-section {
+      max-width: 1100px;
+      margin: 56px auto 0 auto;
+      padding: 0 20px 48px 20px;
+    }
+    .section-title {
+      font-size: 2rem;
+      color: #ff6600;
+      margin-bottom: 7px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .section-subtitle {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px auto;
+      font-size: 1.06rem;
+      color: #c7cceb;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 34px;
+    }
+    @media (max-width: 900px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+    }
+    @media (max-width: 620px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+    .project-card {
+      background: #181f2f;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(30, 60, 110, 0.3);
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid #23263a;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      cursor: pointer;
+    }
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(71, 160, 255, 0.27);
+      border: 1.5px solid #47a0ff;
+    }
+    .project-image {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+    .project-content {
+      padding: 20px 22px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .project-title {
+      color: #ff6600;
+      font-size: 1.32rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+      letter-spacing: .3px;
+    }
+    .project-meta {
+      font-size: 0.89rem;
+      color: #47a0ff;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+    .project-desc {
+      color: #c5cee9;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      margin-bottom: 12px;
+      flex: 1 1 auto;
+    }
+    .project-tech {
+      margin-bottom: 8px;
+      color: #b7bed7;
+      font-size: 0.96rem;
+    }
+    .project-highlights {
+      list-style: disc inside;
+      margin: 3px 0 10px 0;
+      color: #d0d8f7;
+      font-size: 0.93rem;
+      padding-left: 0;
+    }
+    .project-btn {
+      display: inline-block;
+      background: #47a0ff;
+      color: #fff;
+      border-radius: 7px;
+      border: none;
+      padding: 7px 18px;
+      font-size: 0.99rem;
+      cursor: pointer;
+      margin-top: 5px;
+      transition: background 0.14s;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .project-btn:hover {
+      background: #249fff;
+      color: #fff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Load Navbar dynamically -->
+  <header id="navbar"></header>
+
+  <section class="projects-hero">
+  <h1>Our Projects: Innovative Web, Mobile, and AI Solutions</h1>
+  <p>Discover some of CodeClarityTech’s most impactful work—from feature-rich e-commerce platforms to real-time chat apps and smart AI engines.</p>
+</section>
+
+  <section class="projects-section">
+    <div class="section-title">Featured Projects</div>
+    <div class="section-subtitle">
+      Built with modern technologies and a passion for delivering results.
+    </div>
+    <div class="projects-grid">
+      
+      <!-- Project 1: E-commerce Platform -->
+      <article class="project-card" role="article" aria-labelledby="project1-title">
+  <img src="..." alt="E-commerce Platform" class="project-image"/>
+  <div class="project-content">
+    <h3 id="project1-title" class="project-title">E-commerce Platform</h3>
+    <div class="project-meta">Web Application — Ongoing</div>
+    <p class="project-desc">
+      Scalable, fast online marketplace enabling seamless product browsing, advanced filtering, secure checkout, and real-time analytics.
+    </p>
+    <div class="project-tech"><strong>Tech:</strong> React, Node.js, MongoDB, Stripe API</div>
+    <ul class="project-highlights">
+      <li>Secure multi-gateway checkout flow</li>
+      <li>Admin dashboard for analytics and management</li>
+      <li>Mobile-first responsive design</li>
+    </ul>
+    <a href="#" class="project-btn" aria-label="View demo for e-commerce platform">View Demo</a>
+  </div>
+</article>
+
+      <!-- Project 2: Mobile Chat App -->
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1523473827531-8e9c53d17e64?auto=format&fit=crop&w=600&q=80" alt="Mobile Chat App" class="project-image"/>
+        <div class="project-content">
+          <div class="project-title">Mobile Chat App</div>
+          <div class="project-meta">Cross-Platform App &mdash; Completed</div>
+          <div class="project-desc">
+            Real-time messaging app with media sharing, voice notes, group chats, and end-to-end encryption.
+          </div>
+          <div class="project-tech">
+            <strong>Tech:</strong> Flutter, Firebase, WebSocket
+          </div>
+          <ul class="project-highlights">
+            <li>Encrypted one-on-one and group chats</li>
+            <li>Push notifications & multimedia support</li>
+            <li>Activity status and user presence indicators</li>
+          </ul>
+          <a href="#" class="project-btn">View Demo</a>
+        </div>
+      </div>
+      
+      <!-- Project 3: AI Recommendation Engine -->
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="AI Recommendation Engine" class="project-image"/>
+        <div class="project-content">
+          <div class="project-title">AI Recommendation Engine</div>
+          <div class="project-meta">Data Science & AI &mdash; Completed</div>
+          <div class="project-desc">
+            Personalized recommendation engine using machine learning to suggest products, content, or actions to users in real-time.
+          </div>
+          <div class="project-tech">
+            <strong>Tech:</strong> Python, TensorFlow, AWS
+          </div>
+          <ul class="project-highlights">
+            <li>Analyzes behavioral and transactional data</li>
+            <li>Improves conversion rate via personalized suggestions</li>
+            <li>Scalable API for multiple platforms</li>
+          </ul>
+          <a href="#" class="project-btn">View Demo</a>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Load Footer dynamically -->
+  <footer id="footer"></footer>
+
+  <script>
+    function includeHTML(id, url) {
+      fetch(url)
+        .then(response => {
+          if (!response.ok) throw new Error(`Failed to load: ${url}`);
+          return response.text();
+        })
+        .then(content => {
+          document.getElementById(id).innerHTML = content;
+          if (id === 'navbar') {
+            // Initialize nav toggle if needed
+            const navToggle = document.querySelector('.nav-toggle');
+            const navList = document.querySelector('.nav-list');
+            navToggle.addEventListener('click', () => {
+              navList.classList.toggle('nav-open');
+              navToggle.classList.toggle('open');
+            });
+            document.querySelectorAll('.nav-list a').forEach(link => {
+              link.addEventListener('click', () => {
+                if (navList.classList.contains('nav-open')) {
+                  navList.classList.remove('nav-open');
+                  navToggle.classList.remove('open');
+                }
+              });
+            });
+          }
+        })
+        .catch(console.error);
+    }
+    includeHTML('navbar', 'navbar.html');
+    includeHTML('footer', 'footer.html');
+  </script>
+</body>
+</html>

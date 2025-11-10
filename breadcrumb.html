@@ -1,0 +1,50 @@
+<nav aria-label="Breadcrumb" class="breadcrumb-nav">
+  <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item">
+        <span itemprop="name">Home</span>
+      </a>
+      <meta itemprop="position" content="1" />
+    </li>
+  </ol>
+</nav>
+
+<style>
+.breadcrumb-nav {
+  background: rgba(20, 28, 50, 0.3);
+  padding: 8px 0;
+  margin-bottom: 20px;
+}
+
+.breadcrumb {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.breadcrumb-item {
+  color: #b7bed7;
+  font-size: 0.9rem;
+}
+
+.breadcrumb-item:not(:last-child)::after {
+  content: ">";
+  margin: 0 8px;
+  color: #47a0ff;
+}
+
+.breadcrumb-item a {
+  color: #47a0ff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb-item a:hover {
+  color: #ff6600;
+  text-decoration: underline;
+}
+</style>

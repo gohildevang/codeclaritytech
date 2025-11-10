@@ -1,0 +1,20 @@
+<svg width="180" height="40" viewBox="0 0 180 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6600;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#47a0ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Code brackets -->
+  <path d="M8 12 L2 20 L8 28" stroke="url(#logoGradient)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M16 28 L22 20 L16 12" stroke="url(#logoGradient)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Company name -->
+  <text x="30" y="16" font-family="'Poppins', sans-serif" font-size="13" font-weight="600" fill="#fff">Code</text>
+  <text x="30" y="30" font-family="'Poppins', sans-serif" font-size="13" font-weight="600" fill="url(#logoGradient)">Clarity</text>
+  <text x="90" y="23" font-family="'Poppins', sans-serif" font-size="16" font-weight="600" fill="#47a0ff">Tech</text>
+  
+  <!-- Decorative dot -->
+  <circle cx="140" cy="20" r="3" fill="#ff6600"/>
+</svg>

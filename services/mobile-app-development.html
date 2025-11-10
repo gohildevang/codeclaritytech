@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobile App Development | CodeClarityTech - iOS & Android Apps</title>
+  <meta name="description" content="Professional mobile app development services for iOS and Android using Flutter, React Native, and Swift. Custom mobile solutions for your business." />
+  <meta name="keywords" content="mobile app development, iOS apps, Android apps, Flutter, React Native, cross-platform development" />
+  
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    
+    .hero-section {
+      background: linear-gradient(135deg, #141c32 0%, #1a2238 100%);
+      padding: 80px 20px 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+      opacity: 0.3;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .hero-title {
+      font-size: 3.2rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.3rem;
+      color: #c7cceb;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+    }
+    
+    .service-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 60px 0;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      color: #47a0ff;
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: 600;
+    }
+    
+    .platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+    
+    .tech-stack {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .tech-item {
+      border-radius: 5px;
+      padding: 25px 15px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .tech-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .tech-item:hover::before {
+      left: 100%;
+    }
+    
+    .tech-item:hover {
+      background: #2a3142;
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .tech-item img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    }
+    
+    .tech-item span {
+      color: #c7cceb;
+      font-weight: 500;
+      font-size: 0.9rem;
+      display: block;
+    }
+    
+    .platform-card {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .platform-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .platform-card:hover::before {
+      left: 100%;
+    }
+    
+    .platform-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+      box-shadow: 0 10px 30px rgba(71, 160, 255, 0.2);
+    }
+    
+    .platform-icon {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      display: block;
+    }
+    
+    .platform-title {
+      font-size: 1.6rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .platform-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    
+    .platform-features {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+    
+    .platform-features li {
+      color: #c5cee9;
+      margin-bottom: 8px;
+      padding-left: 20px;
+      position: relative;
+    }
+    
+    .platform-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #47a0ff;
+      font-weight: bold;
+    }
+    
+    .app-types {
+      background: #141c32;
+      border-radius: 20px;
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .types-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .type-card {
+      background: #23263a;
+      border-radius: 15px;
+      padding: 30px 25px;
+      text-align: center;
+      transition: all 0.3s ease;
+      border: 1px solid #373b52;
+    }
+    
+    .type-card:hover {
+      background: #2a3142;
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+    }
+    
+    .type-icon {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      display: block;
+      color: #ff6600;
+    }
+    
+    .type-title {
+      color: #47a0ff;
+      font-weight: 600;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    
+    .type-description {
+      color: #c5cee9;
+      font-size: 0.95rem;
+    }
+    
+    .development-process {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .process-timeline {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+    
+    .timeline-item {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 30px 25px;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+    
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .timeline-item:hover::before {
+      left: 100%;
+    }
+    
+    .timeline-item:hover {
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .timeline-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .timeline-title {
+      font-size: 1.3rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .timeline-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    
+    .features-showcase {
+      margin: 60px 0;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    
+    .feature-card {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 30px 25px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 15px;
+      display: block;
+    }
+    
+    .feature-title {
+      font-size: 1.2rem;
+      color: #47a0ff;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    
+    .feature-description {
+      color: #c5cee9;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    
+    .pricing-section {
+      padding: 50px 30px;
+      margin: 60px 0;
+      text-align: center;
+    }
+    
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .pricing-card {
+      background: #23263a;
+      border: 2px solid #373b52;
+      border-radius: 20px;
+      padding: 40px 30px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .pricing-card.popular {
+      border-color: #ff6600;
+      transform: scale(1.05);
+    }
+    
+    .pricing-card.popular::before {
+      content: 'Most Popular';
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff6600;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+    }
+    
+    .pricing-card.popular:hover {
+      transform: translateY(-10px) scale(1.05);
+    }
+    
+    .plan-name {
+      font-size: 1.5rem;
+      color: #47a0ff;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    
+    .plan-price {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+    
+    .plan-features li {
+      color: #c5cee9;
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+    }
+    
+    .plan-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #47a0ff;
+      font-weight: bold;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .platforms-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      
+      .process-timeline {
+        grid-template-columns: 1fr;
+      }
+      
+      .pricing-card.popular {
+        transform: none;
+      }
+      
+      .pricing-card.popular:hover {
+        transform: translateY(-10px);
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .tech-stack {
+        padding: 50px 15px;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        justify-items: center;
+      }
+      
+      .tech-item {
+        padding: 15px 10px;
+        width: 100%;
+        max-width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Mobile App Development</h1>
+      <p class="hero-subtitle">
+        Create powerful, user-friendly mobile applications for iOS and Android using cutting-edge technologies like Flutter, React Native, and Swift.
+      </p>
+      <a href="../contactus.html" class="cta-button">Start Your App Project</a>
+    </div>
+  </section>
+
+  <div class="service-container">
+    <section class="section">
+      <h2 class="section-title">Platform Expertise</h2>
+      <div class="platforms-grid">
+        <div class="platform-card">
+          <span class="platform-icon">📱</span>
+          <h3 class="platform-title">iOS Development</h3>
+          <p class="platform-description">
+            Native iOS apps using Swift and Objective-C, optimized for iPhone and iPad with seamless App Store deployment.
+          </p>
+          <ul class="platform-features">
+            <li>Swift & Objective-C expertise</li>
+            <li>iOS SDK & Xcode proficiency</li>
+            <li>App Store optimization</li>
+            <li>Core Data & CloudKit integration</li>
+            <li>Push notifications & in-app purchases</li>
+          </ul>
+        </div>
+        
+        <div class="platform-card">
+          <span class="platform-icon">🤖</span>
+          <h3 class="platform-title">Android Development</h3>
+          <p class="platform-description">
+            Native Android apps using Kotlin and Java, designed for optimal performance across all Android devices.
+          </p>
+          <ul class="platform-features">
+            <li>Kotlin & Java development</li>
+            <li>Android Studio & Gradle</li>
+            <li>Google Play Store deployment</li>
+            <li>Firebase integration</li>
+            <li>Material Design principles</li>
+          </ul>
+        </div>
+        
+        <div class="platform-card">
+          <span class="platform-icon">🔄</span>
+          <h3 class="platform-title">Cross-Platform</h3>
+          <p class="platform-description">
+            Efficient cross-platform development using Flutter and React Native for faster time-to-market.
+          </p>
+          <ul class="platform-features">
+            <li>Flutter & React Native</li>
+            <li>Single codebase for both platforms</li>
+            <li>Cost-effective development</li>
+            <li>Faster deployment cycles</li>
+            <li>Native performance optimization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-types">
+      <h2 class="section-title">Types of Apps We Build</h2>
+      <div class="types-grid">
+        <div class="type-card">
+          <span class="type-icon">🛒</span>
+          <h3 class="type-title">E-commerce Apps</h3>
+          <p class="type-description">
+            Complete shopping experiences with payment gateways, inventory management, and user-friendly interfaces.
+          </p>
+        </div>
+        
+        <div class="type-card">
+          <span class="type-icon">💬</span>
+          <h3 class="type-title">Social & Chat Apps</h3>
+          <p class="type-description">
+            Real-time messaging, social networking features, and community-building applications.
+          </p>
+        </div>
+        
+        <div class="type-card">
+          <span class="type-icon">🏥</span>
+          <h3 class="type-title">Healthcare Apps</h3>
+          <p class="type-description">
+            HIPAA-compliant medical apps, telemedicine platforms, and health tracking solutions.
+          </p>
+        </div>
+        
+        <div class="type-card">
+          <span class="type-icon">🎓</span>
+          <h3 class="type-title">Educational Apps</h3>
+          <p class="type-description">
+            Interactive learning platforms, course management systems, and educational games.
+          </p>
+        </div>
+        
+        <div class="type-card">
+          <span class="type-icon">💰</span>
+          <h3 class="type-title">FinTech Apps</h3>
+          <p class="type-description">
+            Secure financial applications, payment processing, and banking solutions.
+          </p>
+        </div>
+        
+        <div class="type-card">
+          <span class="type-icon">🎮</span>
+          <h3 class="type-title">Gaming Apps</h3>
+          <p class="type-description">
+            Engaging mobile games with multiplayer features, leaderboards, and in-app purchases.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="development-process">
+      <h2 class="section-title">Our Development Process</h2>
+      <div class="process-timeline">
+        <div class="timeline-item">
+          <div class="timeline-number">1</div>
+          <h3 class="timeline-title">Strategy & Planning</h3>
+          <p class="timeline-description">
+            We analyze your target audience, define app features, create user personas, and develop a comprehensive project roadmap.
+          </p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-number">2</div>
+          <h3 class="timeline-title">UI/UX Design</h3>
+          <p class="timeline-description">
+            Create intuitive wireframes, interactive prototypes, and stunning visual designs that enhance user experience.
+          </p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-number">3</div>
+          <h3 class="timeline-title">Development & Testing</h3>
+          <p class="timeline-description">
+            Agile development with continuous testing, code reviews, and regular client updates throughout the process.
+          </p>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-number">4</div>
+          <h3 class="timeline-title">Launch & Support</h3>
+          <p class="timeline-description">
+            App store submission, launch strategy execution, and ongoing maintenance with regular updates and support.
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <section class="tech-stack">
+      <h2 class="section-title">Mobile Development Technology Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" />
+          <span>Flutter</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" />
+          <span>React Native</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift" />
+          <span>Swift</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" />
+          <span>Kotlin</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+          <span>Java</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+          <span>JavaScript</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" />
+          <span>TypeScript</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" />
+          <span>Firebase</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+          <span>Node.js</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+          <span>MongoDB</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+          <span>PostgreSQL</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" />
+          <span>AWS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-showcase">
+      <h2 class="section-title">Key Features We Implement</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🔐</span>
+          <h3 class="feature-title">User Authentication</h3>
+          <p class="feature-description">
+            Secure login systems with social media integration, biometric authentication, and password recovery.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">💳</span>
+          <h3 class="feature-title">Payment Integration</h3>
+          <p class="feature-description">
+            Multiple payment gateways, secure transactions, and subscription management systems.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🔔</span>
+          <h3 class="feature-title">Push Notifications</h3>
+          <p class="feature-description">
+            Targeted messaging, real-time alerts, and engagement-driven notification strategies.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">📍</span>
+          <h3 class="feature-title">Location Services</h3>
+          <p class="feature-description">
+            GPS integration, geofencing, location-based features, and mapping functionality.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">☁️</span>
+          <h3 class="feature-title">Cloud Integration</h3>
+          <p class="feature-description">
+            Real-time data synchronization, cloud storage, and seamless multi-device experiences.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">📊</span>
+          <h3 class="feature-title">Analytics & Insights</h3>
+          <p class="feature-description">
+            User behavior tracking, performance monitoring, and detailed analytics dashboards.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="pricing-section">
+      <h2 class="section-title">Mobile App Development Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3 class="plan-name">Basic App</h3>
+          <div class="plan-price">$8,999</div>
+          <ul class="plan-features">
+            <li>Single platform (iOS or Android)</li>
+            <li>5-7 core features</li>
+            <li>Basic UI/UX design</li>
+            <li>User authentication</li>
+            <li>App store submission</li>
+            <li>3 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card popular">
+          <h3 class="plan-name">Professional App</h3>
+          <div class="plan-price">$18,999</div>
+          <ul class="plan-features">
+            <li>Cross-platform (iOS & Android)</li>
+            <li>10-15 advanced features</li>
+            <li>Custom UI/UX design</li>
+            <li>Backend & API integration</li>
+            <li>Payment gateway integration</li>
+            <li>Push notifications</li>
+            <li>6 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card">
+          <h3 class="plan-name">Enterprise App</h3>
+          <div class="plan-price">$35,999+</div>
+          <ul class="plan-features">
+            <li>Complex multi-platform app</li>
+            <li>Advanced integrations</li>
+            <li>Custom backend development</li>
+            <li>Real-time features</li>
+            <li>Advanced security</li>
+            <li>Analytics & reporting</li>
+            <li>12 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+      </div>
+    </section> -->
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script>
+    function includeHTML(id, url) {
+      fetch(url)
+        .then(response => {
+          if (!response.ok) throw new Error(`Failed to load ${url}`);
+          return response.text();
+        })
+        .then(content => {
+          document.getElementById(id).innerHTML = content;
+          if (id === 'navbar') {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navList = document.querySelector('.nav-list');
+            if (navToggle && navList) {
+              navToggle.addEventListener('click', () => {
+                navList.classList.toggle('nav-open');
+                navToggle.classList.toggle('open');
+              });
+              document.querySelectorAll('.nav-list a').forEach(link => {
+                link.addEventListener('click', () => {
+                  if (navList.classList.contains('nav-open')) {
+                    navList.classList.remove('nav-open');
+                    navToggle.classList.remove('open');
+                  }
+                });
+              });
+            }
+          }
+        })
+        .catch(console.error);
+    }
+
+    includeHTML('navbar', '../navbar.html');
+    includeHTML('footer', '../footer.html');
+  </script>
+</body>
+</html>

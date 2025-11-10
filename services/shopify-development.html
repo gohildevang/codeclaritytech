@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopify Development Services | CodeClarityTech - E-commerce Solutions</title>
+  <meta name="description" content="Professional Shopify development services. Custom themes, apps, store setup, and optimization for powerful e-commerce solutions." />
+  <meta name="keywords" content="Shopify development, e-commerce, custom themes, Shopify apps, online store, Shopify migration" />
+  
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+     
+    .hero-section {
+      background: linear-gradient(135deg, #141c32 0%, #1a2238 100%);
+      padding: 80px 20px 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+        
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+      opacity: 0.3;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .hero-title {
+      font-size: 3.2rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.3rem;
+      color: #c7cceb;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+    }
+    
+    .service-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 60px 0;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      color: #47a0ff;
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: 600;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    
+    .feature-card {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .feature-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .feature-card:hover::before {
+      left: 100%;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+      box-shadow: 0 10px 30px rgba(71, 160, 255, 0.2);
+    }
+    
+    .feature-icon {
+      font-size: 3rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      display: block;
+    }
+    
+    .feature-title {
+      font-size: 1.4rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .feature-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+    }
+    
+    .feature-list li {
+      color: #c5cee9;
+      margin-bottom: 8px;
+      padding-left: 20px;
+      position: relative;
+      font-size: 0.9rem;
+    }
+    
+    .feature-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #47a0ff;
+      font-weight: bold;
+    }
+    
+    .tech-stack {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .tech-item {
+      border-radius: 5px;
+      padding: 25px 15px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .tech-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .tech-item:hover::before {
+      left: 100%;
+    }
+    
+    .tech-item:hover {
+      background: #2a3142;
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .tech-item img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    }
+    
+    .tech-item span {
+      color: #c7cceb;
+      font-weight: 500;
+      font-size: 0.9rem;
+      display: block;
+    }
+    
+    .process-section {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+    
+    .process-step {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 30px 25px;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+    
+    .process-step::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .process-step:hover::before {
+      left: 100%;
+    }
+    
+    .process-step:hover {
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .step-title {
+      font-size: 1.3rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .step-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    
+    .pricing-section {
+      padding: 50px 30px;
+      margin: 60px 0;
+      text-align: center;
+    }
+    
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .pricing-card {
+      background: #23263a;
+      border: 2px solid #373b52;
+      border-radius: 20px;
+      padding: 40px 30px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .pricing-card.popular {
+      border-color: #ff6600;
+      transform: scale(1.05);
+    }
+    
+    .pricing-card.popular::before {
+      content: 'Most Popular';
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff6600;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+    }
+    
+    .pricing-card.popular:hover {
+      transform: translateY(-10px) scale(1.05);
+    }
+    
+    .plan-name {
+      font-size: 1.5rem;
+      color: #47a0ff;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    
+    .plan-price {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 30px;
+    }
+    
+    .plan-features li {
+      color: #c5cee9;
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+    }
+    
+    .plan-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #47a0ff;
+      font-weight: bold;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      
+      .pricing-card.popular {
+        transform: none;
+      }
+      
+      .pricing-card.popular:hover {
+        transform: translateY(-10px);
+      }
+      
+      .process-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .tech-stack {
+        padding: 50px 15px;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        justify-items: center;
+      }
+      
+      .tech-item {
+        padding: 15px 10px;
+        width: 100%;
+        max-width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Shopify Development Services</h1>
+      <p class="hero-subtitle">
+        Build powerful, scalable e-commerce stores with custom Shopify solutions tailored to your brand and business needs.
+      </p>
+      <a href="../contactus.html" class="cta-button">Start Your Store</a>
+    </div>
+  </section>
+
+  <div class="service-container">
+    <section class="section">
+      <h2 class="section-title">Our Shopify Services</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🏪</span>
+          <h3 class="feature-title">Custom Shopify Store Setup</h3>
+          <p class="feature-description">
+            Complete store setup from scratch with custom design, product configuration, and payment gateway integration.
+          </p>
+          <ul class="feature-list">
+            <li>Store configuration & setup</li>
+            <li>Product catalog creation</li>
+            <li>Payment gateway integration</li>
+            <li>Shipping configuration</li>
+            <li>Tax settings & compliance</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🎨</span>
+          <h3 class="feature-title">Custom Theme Development</h3>
+          <p class="feature-description">
+            Unique, responsive themes built from scratch to match your brand identity and provide exceptional user experience.
+          </p>
+          <ul class="feature-list">
+            <li>Custom theme design</li>
+            <li>Responsive development</li>
+            <li>Brand-focused styling</li>
+            <li>Performance optimization</li>
+            <li>Cross-browser compatibility</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🚀</span>
+          <h3 class="feature-title">Shopify App Development</h3>
+          <p class="feature-description">
+            Custom Shopify apps to extend functionality and integrate with third-party services for enhanced capabilities.
+          </p>
+          <ul class="feature-list">
+            <li>Private app development</li>
+            <li>Public app store apps</li>
+            <li>API integrations</li>
+            <li>Custom functionality</li>
+            <li>App store submission</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">📈</span>
+          <h3 class="feature-title">Store Optimization</h3>
+          <p class="feature-description">
+            Improve your existing Shopify store's performance, conversion rates, and search engine visibility.
+          </p>
+          <ul class="feature-list">
+            <li>Speed optimization</li>
+            <li>SEO improvements</li>
+            <li>Conversion rate optimization</li>
+            <li>Mobile optimization</li>
+            <li>Analytics setup</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🔄</span>
+          <h3 class="feature-title">Migration Services</h3>
+          <p class="feature-description">
+            Seamless migration from other platforms to Shopify with data preservation and minimal downtime.
+          </p>
+          <ul class="feature-list">
+            <li>Platform migration</li>
+            <li>Data transfer</li>
+            <li>URL redirects</li>
+            <li>SEO preservation</li>
+            <li>Testing & validation</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🛠️</span>
+          <h3 class="feature-title">Maintenance & Support</h3>
+          <p class="feature-description">
+            Ongoing maintenance, updates, and technical support to keep your store running smoothly and securely.
+          </p>
+          <ul class="feature-list">
+            <li>Regular updates</li>
+            <li>Security monitoring</li>
+            <li>Bug fixes</li>
+            <li>Performance monitoring</li>
+            <li>24/7 support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-stack">
+      <h2 class="section-title">Shopify Development Technology Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/shopify/shopify-original.svg" alt="Shopify" />
+          <span>Shopify</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+          <span>HTML5</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+          <span>CSS3</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+          <span>JavaScript</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+          <span>React</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+          <span>Node.js</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" />
+          <span>GraphQL</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="Ruby" />
+          <span>Ruby</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <h2 class="section-title">Our Development Process</h2>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Discovery & Strategy</h3>
+          <p class="step-description">
+            Understand your business goals, target audience, and create a comprehensive e-commerce strategy.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Design & Planning</h3>
+          <p class="step-description">
+            Create wireframes, mockups, and detailed project plans with timeline and milestones.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Development & Testing</h3>
+          <p class="step-description">
+            Build your custom Shopify store with rigorous testing across devices and browsers.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <h3 class="step-title">Launch & Optimization</h3>
+          <p class="step-description">
+            Deploy your store, provide training, and continuously optimize for better performance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="pricing-section">
+      <h2 class="section-title">Pricing Plans</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3 class="plan-name">Basic Store</h3>
+          <div class="plan-price">$1,999</div>
+          <ul class="plan-features">
+            <li>Shopify store setup</li>
+            <li>Theme customization</li>
+            <li>Product upload (up to 50)</li>
+            <li>Payment gateway setup</li>
+            <li>Basic SEO optimization</li>
+            <li>3 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card popular">
+          <h3 class="plan-name">Custom Store</h3>
+          <div class="plan-price">$4,999</div>
+          <ul class="plan-features">
+            <li>Custom theme development</li>
+            <li>Advanced functionality</li>
+            <li>Third-party integrations</li>
+            <li>Custom app development</li>
+            <li>Performance optimization</li>
+            <li>6 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card">
+          <h3 class="plan-name">Enterprise</h3>
+          <div class="plan-price">$9,999+</div>
+          <ul class="plan-features">
+            <li>Complex e-commerce platform</li>
+            <li>Multi-store management</li>
+            <li>Advanced integrations</li>
+            <li>Custom workflows</li>
+            <li>Dedicated support team</li>
+            <li>12 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+      </div>
+    </section> -->
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script>
+    function includeHTML(id, url) {
+      fetch(url)
+        .then(response => {
+          if (!response.ok) throw new Error(`Failed to load ${url}`);
+          return response.text();
+        })
+        .then(content => {
+          document.getElementById(id).innerHTML = content;
+          if (id === 'navbar') {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navList = document.querySelector('.nav-list');
+            if (navToggle && navList) {
+              navToggle.addEventListener('click', () => {
+                navList.classList.toggle('nav-open');
+                navToggle.classList.toggle('open');
+              });
+              document.querySelectorAll('.nav-list a').forEach(link => {
+                link.addEventListener('click', () => {
+                  if (navList.classList.contains('nav-open')) {
+                    navList.classList.remove('nav-open');
+                    navToggle.classList.remove('open');
+                  }
+                });
+              });
+            }
+          }
+        })
+        .catch(console.error);
+    }
+
+    includeHTML('navbar', '../navbar.html');
+    includeHTML('footer', '../footer.html');
+  </script>
+</body>
+</html>

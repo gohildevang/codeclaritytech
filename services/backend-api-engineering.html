@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Backend & API Engineering | CodeClarityTech - Scalable Server Solutions</title>
+  <meta name="description" content="Professional backend development and API engineering services using Node.js, Django, Express, GraphQL, MongoDB, and PostgreSQL for robust server solutions." />
+  <meta name="keywords" content="backend development, API engineering, Node.js, Django, Express, GraphQL, REST API, microservices" />
+  
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    
+    .hero-section {
+      background: linear-gradient(135deg, #141c32 0%, #1a2238 100%);
+      padding: 80px 20px 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+      opacity: 0.3;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .hero-title {
+      font-size: 3.2rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .hero-subtitle {
+      font-size: 1.3rem;
+      color: #c7cceb;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+    }
+    
+    .service-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 60px 0;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      color: #47a0ff;
+      text-align: center;
+      margin-bottom: 50px;
+      font-weight: 600;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    
+    .feature-card {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .feature-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .feature-card:hover::before {
+      left: 100%;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+      box-shadow: 0 10px 30px rgba(71, 160, 255, 0.2);
+    }
+    
+    .feature-icon {
+      font-size: 3rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      display: block;
+    }
+    
+    .feature-title {
+      font-size: 1.4rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .feature-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    
+    .tech-stack {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .tech-item {
+      border-radius: 5px;
+      padding: 25px 15px;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .tech-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .tech-item:hover::before {
+      left: 100%;
+    }
+    
+    .tech-item:hover {
+      background: #2a3142;
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .tech-item img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    }
+    
+    .tech-item span {
+      color: #c7cceb;
+      font-weight: 500;
+      font-size: 0.9rem;
+      display: block;
+    }
+    
+    .process-section {
+      padding: 50px 30px;
+      margin: 60px 0;
+    }
+    
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+    }
+    
+    .process-step {
+      background: #181f2f;
+      border: 2px solid #23263a;
+      border-radius: 20px;
+      padding: 30px 25px;
+      text-align: center;
+      position: relative;
+      transition: all 0.3s ease;
+      overflow: hidden;
+    }
+    
+    .process-step::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(71, 160, 255, 0.1), transparent);
+      transition: left 0.5s;
+    }
+    
+    .process-step:hover::before {
+      left: 100%;
+    }
+    
+    .process-step:hover {
+      transform: translateY(-5px);
+      border-color: #47a0ff;
+      box-shadow: 0 8px 25px rgba(71, 160, 255, 0.15);
+    }
+    
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(45deg, #ff6600, #e65c00);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: white;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+    
+    .step-title {
+      font-size: 1.3rem;
+      color: #47a0ff;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+    
+    .step-description {
+      color: #c5cee9;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    
+    .pricing-section {
+      padding: 50px 30px;
+      margin: 60px 0;
+      text-align: center;
+    }
+    
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    
+    .pricing-card {
+      background: #23263a;
+      border: 2px solid #373b52;
+      border-radius: 20px;
+      padding: 40px 30px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .pricing-card.popular {
+      border-color: #ff6600;
+      transform: scale(1.05);
+    }
+    
+    .pricing-card.popular::before {
+      content: 'Most Popular';
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff6600;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      border-color: #47a0ff;
+    }
+    
+    .pricing-card.popular:hover {
+      transform: translateY(-10px) scale(1.05);
+    }
+    
+    .plan-name {
+      font-size: 1.5rem;
+      color: #47a0ff;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    
+    .plan-price {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    
+    .plan-features {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+    
+    .plan-features li {
+      color: #c5cee9;
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+    }
+    
+    .plan-features li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #47a0ff;
+      font-weight: bold;
+    }
+    
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      
+      .pricing-card.popular {
+        transform: none;
+      }
+      
+      .pricing-card.popular:hover {
+        transform: translateY(-10px);
+      }
+      
+      .process-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .tech-stack {
+        padding: 50px 15px;
+      }
+      
+      .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        justify-items: center;
+      }
+      
+      .tech-item {
+        padding: 15px 10px;
+        width: 100%;
+        max-width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Backend & API Engineering</h1>
+      <p class="hero-subtitle">
+        Build robust, scalable backend systems and APIs that power your applications with cutting-edge technologies and best practices.
+      </p>
+      <a href="../contactus.html" class="cta-button">Start Your Backend Project</a>
+    </div>
+  </section>
+
+  <div class="service-container">
+    <section class="section">
+      <h2 class="section-title">What We Build</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🔧</span>
+          <h3 class="feature-title">RESTful APIs</h3>
+          <p class="feature-description">
+            Comprehensive REST APIs with proper HTTP methods, status codes, and documentation for seamless integration.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🚀</span>
+          <h3 class="feature-title">GraphQL APIs</h3>
+          <p class="feature-description">
+            Flexible GraphQL APIs that allow clients to request exactly the data they need, reducing over-fetching.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🏗️</span>
+          <h3 class="feature-title">Microservices Architecture</h3>
+          <p class="feature-description">
+            Scalable microservices that can be developed, deployed, and scaled independently for maximum flexibility.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">🔐</span>
+          <h3 class="feature-title">Authentication & Security</h3>
+          <p class="feature-description">
+            Secure authentication systems with JWT, OAuth2, and role-based access control for data protection.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">💾</span>
+          <h3 class="feature-title">Database Design</h3>
+          <p class="feature-description">
+            Optimized database schemas and queries for both SQL and NoSQL databases with proper indexing strategies.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <span class="feature-icon">⚡</span>
+          <h3 class="feature-title">Performance Optimization</h3>
+          <p class="feature-description">
+            High-performance backends with caching, load balancing, and optimization techniques for speed and reliability.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech-stack">
+      <h2 class="section-title">Backend Technology Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+          <span>Node.js</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" />
+          <span>Express</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+          <span>Python</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" />
+          <span>Django</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" />
+          <span>GraphQL</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+          <span>MongoDB</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+          <span>PostgreSQL</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" />
+          <span>Redis</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />
+          <span>Docker</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" />
+          <span>Kubernetes</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" />
+          <span>AWS</span>
+        </div>
+        <div class="tech-item">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx" />
+          <span>Nginx</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <h2 class="section-title">Our Development Process</h2>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Architecture Planning</h3>
+          <p class="step-description">
+            Design scalable system architecture, define API specifications, and plan database schemas for optimal performance.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <h3 class="step-title">API Development</h3>
+          <p class="step-description">
+            Build robust APIs with proper error handling, validation, and comprehensive documentation using industry standards.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Testing & Security</h3>
+          <p class="step-description">
+            Implement comprehensive testing, security measures, and performance optimization for production-ready systems.
+          </p>
+        </div>
+        
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <h3 class="step-title">Deployment & Monitoring</h3>
+          <p class="step-description">
+            Deploy to cloud infrastructure with monitoring, logging, and automated scaling for reliable operations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section class="pricing-section">
+      <h2 class="section-title">Backend Development Pricing</h2>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3 class="plan-name">Basic API</h3>
+          <div class="plan-price">$4,999</div>
+          <ul class="plan-features">
+            <li>REST API development</li>
+            <li>Database integration</li>
+            <li>Basic authentication</li>
+            <li>API documentation</li>
+            <li>3 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card popular">
+          <h3 class="plan-name">Professional Backend</h3>
+          <div class="plan-price">$12,999</div>
+          <ul class="plan-features">
+            <li>Microservices architecture</li>
+            <li>GraphQL & REST APIs</li>
+            <li>Advanced security features</li>
+            <li>Performance optimization</li>
+            <li>Cloud deployment</li>
+            <li>6 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+        
+        <div class="pricing-card">
+          <h3 class="plan-name">Enterprise Solution</h3>
+          <div class="plan-price">$25,999+</div>
+          <ul class="plan-features">
+            <li>Complex system architecture</li>
+            <li>High availability setup</li>
+            <li>Advanced monitoring</li>
+            <li>Auto-scaling infrastructure</li>
+            <li>Dedicated support team</li>
+            <li>12 months support</li>
+          </ul>
+          <a href="../contactus.html" class="cta-button">Get Started</a>
+        </div>
+      </div>
+    </section> -->
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script>
+    function includeHTML(id, url) {
+      fetch(url)
+        .then(response => {
+          if (!response.ok) throw new Error(`Failed to load ${url}`);
+          return response.text();
+        })
+        .then(content => {
+          document.getElementById(id).innerHTML = content;
+          if (id === 'navbar') {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navList = document.querySelector('.nav-list');
+            if (navToggle && navList) {
+              navToggle.addEventListener('click', () => {
+                navList.classList.toggle('nav-open');
+                navToggle.classList.toggle('open');
+              });
+              document.querySelectorAll('.nav-list a').forEach(link => {
+                link.addEventListener('click', () => {
+                  if (navList.classList.contains('nav-open')) {
+                    navList.classList.remove('nav-open');
+                    navToggle.classList.remove('open');
+                  }
+                });
+              });
+            }
+          }
+        })
+        .catch(console.error);
+    }
+
+    includeHTML('navbar', '../navbar.html');
+    includeHTML('footer', '../footer.html');
+  </script>
+</body>
+</html>
